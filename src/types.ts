@@ -1,7 +1,9 @@
 type SeriesSize = 'sm' | 'md' | 'lg';
 
 export interface SimpleOptions {
-  text: string;
+  longitude: string;
+  latitude: string;
+  value: string;
   showSeriesCount: boolean;
   seriesCountSize: SeriesSize;
 }

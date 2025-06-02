@@ -15,26 +15,22 @@ export const plugin = new PanelPlugin<SimpleOptions>(SimplePanel).setPanelOption
       name: 'Show series counter',
       defaultValue: false,
     })
-    .addRadio({
-      path: 'seriesCountSize',
-      defaultValue: 'sm',
-      name: 'Series counter size',
-      settings: {
-        options: [
-          {
-            value: 'sm',
-            label: 'Small',
-          },
-          {
-            value: 'md',
-            label: 'Medium',
-          },
-          {
-            value: 'lg',
-            label: 'Large',
-          },
-        ],
-      },
-      showIf: (config) => config.showSeriesCount,
+    .addTextInput({
+      path: 'longitude',
+      name: 'Longitude column',
+      description: 'Column name of longitude values',
+      defaultValue: 'longitude',
+    })
+    .addTextInput({
+      path: 'latitude',
+      name: 'Latitude column',
+      description: 'Column name of latitude values',
+      defaultValue: 'latitude',
+    })
+    .addTextInput({
+      path: 'value',
+      name: 'Value column',
+      description: 'Column name of values',
+      defaultValue: 'rtt',
     });
 });
